@@ -1,5 +1,6 @@
 ## Emilia Sculpt Project 🗿✨  
 *Sculpting Emilia in Blender*
+
 _Status: Finished_
 
 This project showcases the process of sculpting **Emilia** in Blender, exploring the fundamentals of character sculpting. The goal was to create a detailed and expressive character model, focusing on anatomy, hair sculpting, and facial expressions.
