@@ -1,8 +1,8 @@
 ## Turbine Scene Project 🌪️⚙️  
-*Creating the Turbine Scene in Blender*
-_Status: Finished_
+_Project status: Finished_\
+_Repository_: [emilia-female-hero-sculpt-repo](https://github.com/ux-fran/turbine-factory-urban-decay-repo)
 
-This project showcases the creation of a **Turbine Scene** using Blender, inspired by industrial designs and atmospheric lighting. The scene was a great opportunity to learn key techniques in 3D modeling, composition, and lighting to create a dynamic, highly detailed environment.
+This project showcases the creation of a **Turbine Factory Scene** using Blender, inspired by industrial designs and atmospheric lighting. The scene was a great opportunity to learn key techniques in 3D modeling, composition, and lighting to create a dynamic, highly detailed environment.
 
 <img width="455" alt="image" src="https://github.com/user-attachments/assets/0c2ed8b9-2e00-4a28-aeaa-03659534292d">
 
@@ -10,7 +10,7 @@ This project showcases the creation of a **Turbine Scene** using Blender, inspir
 - **Goal**: To design a abandoned turbine scene with industrial elements, focusing on lighting, materials, and composition.
 - **Art Style**: Realistic industrial design with strong attention to detail and lighting.
 - **Tools Used**: Blender 3D for modeling and scene creation, and Photoshop for texture enhancement and post-processing.
-- **Project Inspiration**: [4 Things I Learned from Max Hay: Creating the Turbine Scene](https://www.fran43cg.com/blog/2024/06/19/4-things-i-learned-from-max-hay-creating-the-turbine-scene/)
+- **Project Inspiration**: [4 Things I Learned from Max Hay: Creating the Turbine Scene](https://www.fran43cg.com/blog/2024/06/19/4-things-i-learned-from-max-hay-creating-the-turbine-scene/) (my blog)
 
 ### Key Features
 - **Industrial Design**: The turbine is designed with intricate details, giving it a mechanical, realistic feel.
