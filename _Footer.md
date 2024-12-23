@@ -1,1 +1,0 @@
-![fran43cg logo](https://www.fran43cg.com/wp-content/uploads/2024/09/cropped-cube-1.png)
