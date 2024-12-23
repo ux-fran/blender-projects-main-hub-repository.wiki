@@ -1,7 +1,7 @@
 ## Bax Music Game Design 🎮🎵  
 *Creating a Cute Gaming World in Blender*
 
-_Status**: Finished_
+_Status: Finished_
 
 This project focuses on designing a fun and cute gaming world for a music-based game using **Blender**. Inspired by playful, cartoony aesthetics, the project combines 3D modeling and animation techniques to create an engaging game environment.
 
