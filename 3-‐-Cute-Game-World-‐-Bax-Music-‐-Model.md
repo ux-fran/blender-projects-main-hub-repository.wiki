@@ -10,7 +10,7 @@ This project focuses on designing a fun and cute gaming world for a music-based 
 - **Goal**: Design a colorful, interactive game environment where music is central to the gameplay.
 - **Art Style**: Cute and vibrant, focusing on a playful gaming experience.
 - **Tools Used**: Blender 3D, Substance Painter, and additional design software.
-- **Project Inspiration**: [Creating a Cute Gaming World in Blender](https://www.fran43cg.com/blog/2024/07/24/creating-a-cute-gaming-world-in-blender/)
+- **Project Inspiration**: [Creating a Cute Gaming World in Blender](https://www.fran43cg.com/blog/2024/07/24/creating-a-cute-gaming-world-in-blender/) (my blog)
 
 ### Key Features
 - **Interactive Music Elements**: Players interact with objects in the environment that create music or sound effects.
