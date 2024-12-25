@@ -1,4 +1,5 @@
 # Rosa Anime Character
+
 _Project status: Finished_\
 _Repository_: [Rosa - Anime Girl - repo](https://github.com/ux-fran/rosa-anime-character-repo)
 ---
