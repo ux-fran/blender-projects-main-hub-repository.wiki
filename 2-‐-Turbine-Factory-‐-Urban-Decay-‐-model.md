@@ -1,6 +1,6 @@
 ## Turbine Scene Project 🌪️⚙️  
 _Project status: Finished_\
-_Repository_: [emilia-female-hero-sculpt-repo](https://github.com/ux-fran/turbine-factory-urban-decay-repo)
+_Repository_: [Turbine factory - urban Decay - repo](https://github.com/ux-fran/turbine-factory-urban-decay-repo)
 
 This project showcases the creation of a **Turbine Factory Scene** using Blender, inspired by industrial designs and atmospheric lighting. The scene was a great opportunity to learn key techniques in 3D modeling, composition, and lighting to create a dynamic, highly detailed environment.
 
