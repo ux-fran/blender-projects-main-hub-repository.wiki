@@ -1,10 +1,10 @@
-# Rosa Anime Character\
+## **Rosa Anime Character**
 
 _Project status: Finished_\
 _Repository_: [Rosa - Anime Girl - repo](https://github.com/ux-fran/rosa-anime-character-repo)
 ---
 
-## **Project Overview**
+### **Project Overview**
 
 The **Rosa Anime Character Project** documents the creation of *Rosa*, a 3D-modeled anime character. This project was completed by following [Grant Abbit's Anime Character Course](https://www.youtube.com/watch?v=KckpKgQjfyc) and giving it a personal twist. The goal was to explore character modeling and create a compelling scene that tells a story.
 
@@ -12,7 +12,7 @@ This project also served as a "side quest" to deepen knowledge of modeling, topo
 
 ---
 
-## **Key Features**
+### **Key Features**
 
 1. **Character Modeling**:
    - Focused on learning topology, edge flow, and UV unwrapping for efficient character modeling.
@@ -27,14 +27,14 @@ This project also served as a "side quest" to deepen knowledge of modeling, topo
 
 ---
 
-## **Final Screenshots**
+### **Final Screenshots**
 
-### **Rendered Scene**
+#### **Rendered Scene**
 ![Anime fantasy fight6](https://github.com/user-attachments/assets/babf8e91-4fe6-4c7e-a3c1-41661c625dad)
 
 ---
 
-## **Resources & Links**
+### **Resources & Links**
 
 - **Backlog & Kanban Board**:
   - [Backlog](https://github.com/users/ux-fran/projects/65)
@@ -44,14 +44,14 @@ This project also served as a "side quest" to deepen knowledge of modeling, topo
 
 ---
 
-## **Credits**
+### **Credits**
 
 - **Grant Abbit**: For the comprehensive anime character course.
 - **Fran43CG**: For applying a creative twist and completing this project.
 
 ---
 
-## **Final Notes**
+### **Final Notes**
 
 The **Rosa Anime Character Project** was a significant milestone in understanding topology, UV unwrapping, and rigging. It provided valuable lessons that are now being applied to the ongoing **Darius Male Hero Sculpt**. For a full overview of Blender projects, check out the **[Blender-Projects-Repo Wiki](https://github.com/ux-fran/blender-projects-main-hub-repo/wiki)**.
 
