@@ -40,7 +40,7 @@ Check out the sidebar for links to my current projects! 🗂️
 
 ## 🔥 Why GitHub?
 
-I use GitHub to plan and manage my creative projects because it helps me stay organized and finish what I start. My approach is inspired by Agile workflows—breaking big projects into smaller tasks, prioritizing, and tracking progress.
+I use GitHub to plan and manage my creative projects because it helps me stay organized and finish what I start. My approach is inspired by Agile workflows—breaking big projects into smaller tasks, prioritizing, and tracking progress, just like I do in my professional work as a freelance UX-designer. I took what I learned about project management into my creative Blender journey to stay on track and actually finish projects.
 
 Blender projects can get overwhelming, and this method helps me stay on track without getting stuck in the details. If you want to see how I plan my projects (and maybe steal a few tips), check out my backlog boards and milestone trackers.
 
@@ -55,4 +55,4 @@ All the information shared here is for educational purposes. Feel free to learn 
 ## 🌟 Let’s Stay Connected!  
 Follow my progress on my YouTube channel, **[Fran43CG](https://www.youtube.com/@Fran43CG)**, where I share project updates, live coworking sessions, and behind-the-scenes vlogs. I’d love to hear your thoughts, so don’t hesitate to comment and connect!
 
-Thank you for being part of this journey. Let’s make 2025 a creative year to remember! ✨
+Thank you for being part of this journey. ✨
