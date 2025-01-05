@@ -1,6 +1,7 @@
 ## Emilia Sculpt Project 🗿✨  
-_Project status: Finished_\
-_Repository_: [emilia-female-hero-sculpt-repo](https://github.com/ux-fran/emilia-female-hero-sculpt-repo)
+_Project status: Finished_ 🎉\
+_Repository_: [emilia-female-hero-sculpt-repo](https://github.com/ux-fran/emilia-female-hero-sculpt-repo)\
+_Project Progress_: [Emilia progress](https://github.com/users/ux-fran/projects/65)
 
 This project showcases the process of sculpting **Emilia** in Blender, exploring the fundamentals of character sculpting. The goal was to create a detailed and expressive character model, focusing on anatomy, hair sculpting, and facial expressions.
 
