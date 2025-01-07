@@ -8,7 +8,7 @@
 - Resources I’ve used  
 - Final renders and insights  
 
-👉 **Head over to the [Code tab](../../) to explore my projects and see what I'm working on!**  
+👉 **Head over to the [Code tab](https://github.com/ux-fran/blender-projects-main-hub-repository) to explore my projects and see what I'm working on!**  
 
 ---
 
