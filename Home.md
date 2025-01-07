@@ -32,8 +32,8 @@ Here’s a quick overview of what you can expect in each project repository:
 I use GitHub as my **project management hub** to keep track of my progress, document my learning journey, and stay organized with my Blender projects. It’s my **Kanban board, to-do list, and digital journal** all in one place.  
 
 If you're curious about my workflow, check out:  
-- **[My Agile Workflow for Blender Projects](../../)**  
-- **[GitHub Terminology for Beginners](../../)**  
+- **[My Agile Workflow for Blender Projects](https://github.com/ux-fran/blender-projects-main-hub-repository?tab=readme-ov-file#-my-agile-workflow-for-blender-projects)**  
+- **[GitHub Terminology for Beginners](https://github.com/ux-fran/blender-projects-main-hub-repository?tab=readme-ov-file#-github-terminology-for-non-github-users)**  
 
 ---
 
